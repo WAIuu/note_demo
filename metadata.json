@@ -1,0 +1,5 @@
+{
+  "name": "灵感笔记 (InspoNote)",
+  "description": "一个现代化、极简风格的网页版记事本，集成 Google Gemini AI 辅助写作功能。",
+  "requestFramePermissions": []
+}
